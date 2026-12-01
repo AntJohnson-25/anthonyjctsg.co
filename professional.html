@@ -39,9 +39,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
-    <!-- Christmas theme, Dec 1 to Dec 31 (site.css + winter.js). ?season=winter or
-         ?season=off previews it on any day. -->
-    <script>(function () { var q = /[?&]season=(winter|off)/.exec(location.search), m = new Date().getMonth(); if (q ? q[1] === 'winter' : m === 11) { document.documentElement.classList.add('winter'); } }());</script>
+    <!-- Christmas theme, Dec 1 through New Year's Day (site.css + winter.js). ?season=winter
+         or ?season=off previews it on any day. -->
+    <script>(function () { var q = /[?&]season=(winter|off)/.exec(location.search), d = new Date(), m = d.getMonth(); if (q ? q[1] === 'winter' : m === 11 || (m === 0 && d.getDate() === 1)) { document.documentElement.classList.add('winter'); } }());</script>
     <link rel="stylesheet" href="site.css?v=7">
 
     <script type="application/ld+json">

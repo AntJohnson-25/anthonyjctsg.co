@@ -317,7 +317,7 @@ footer a:hover { color: #fff; }
 }
 
 /* ---------- Christmas / winter theme ----------
-   On from Dec 1 to Dec 31: the inline script in each page's <head> adds
+   On from Dec 1 through New Year's Day: the inline script in each page's <head> adds
    html.winter by date (?season=winter or ?season=off to preview any day). Out
    of season none of this matches. The snow comes from winter.js. Holly red
    accents keep white button text above 4.5:1. */
