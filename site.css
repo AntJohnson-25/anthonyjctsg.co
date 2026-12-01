@@ -316,6 +316,50 @@ footer a:hover { color: #fff; }
     .nav a.btn-sm { padding: 8px 12px; }
 }
 
+/* ---------- Christmas / winter theme ----------
+   On from Dec 1 to Dec 31: the inline script in each page's <head> adds
+   html.winter by date (?season=winter or ?season=off to preview any day). Out
+   of season none of this matches. The snow comes from winter.js. Holly red
+   accents keep white button text above 4.5:1. */
+html.winter {
+    --accent: #b3202e;
+    --accent-2: #ee5c66;
+    --accent-soft: #ffd6da;
+}
+
+/* A cold moonlit glow at the top right and a pine one low on the left. */
+html.winter .stage {
+    background:
+        radial-gradient(900px 480px at 80% -10%, rgba(150, 190, 240, .2), transparent 70%),
+        radial-gradient(700px 420px at -5% 110%, rgba(31, 122, 74, .24), transparent 70%),
+        radial-gradient(500px 300px at 50% 120%, rgba(179, 32, 46, .12), transparent 70%),
+        var(--bg);
+}
+
+html.winter .play-button { background: rgba(179, 32, 46, .94); }
+
+/* A Christmas wreath beside the logo and name (just the logo on phones). */
+html.winter .brand::after {
+    content: "";
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    background: url("wreath.svg") center / contain no-repeat;
+}
+
+/* A small snowflake in front of the hero and page labels. */
+html.winter .label::before {
+    content: "";
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    margin-right: 8px;
+    vertical-align: -2px;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9 3.5l3 3 3-3M9 20.5l3-3 3 3M3.6 10.6l4.1-1.1-1.1-4.1M20.4 13.4l-4.1 1.1 1.1 4.1M3.6 13.4l4.1 1.1-1.1 4.1M20.4 10.6l-4.1-1.1 1.1-4.1'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9 3.5l3 3 3-3M9 20.5l3-3 3 3M3.6 10.6l4.1-1.1-1.1-4.1M20.4 13.4l-4.1 1.1 1.1 4.1M3.6 13.4l4.1 1.1-1.1 4.1M20.4 10.6l-4.1-1.1 1.1-4.1'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .rise { animation: none; }
