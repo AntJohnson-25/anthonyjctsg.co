@@ -667,6 +667,14 @@
             .card-body { padding: 32px; }
         }
 
+        /* Five cards: YouTube is a strip across the top, the other four sit under it. */
+        @media (min-width: 981px) {
+            .links .yt-card { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr auto; column-gap: 24px; row-gap: 2px; align-items: center; padding: 18px 24px; }
+            .links .yt-logo { grid-row: 1 / 4; margin: 0; }
+            .links .yt-card .kicker, .links .yt-card h3, .links .yt-card p { grid-column: 2; }
+            .links .yt-card .go { grid-column: 3; grid-row: 1 / 4; margin: 0; padding: 0; }
+        }
+
         @media (max-width: 720px) {
             .card-body { padding: 24px 20px; }
             .portrait-card { width: min(62vw, 240px); }
@@ -835,6 +843,12 @@
                                 <h3>Free browser games</h3>
                                 <p>More than 20 games I build solo, start to finish, from Summer Cash Dash to SQL Crime Labs. No download, no account.</p>
                                 <span class="go ext">Play at anthonyjctsg.online</span>
+                            </a>
+                            <a class="link-card" href="https://kit.anthonyjctsg.com/" target="_blank" rel="noopener">
+                                <span class="kicker">New</span>
+                                <h3>AI Game Studio Kit</h3>
+                                <p>Make and sell your own 3D game with AI. Skills, guides and a studio folder your AI follows, in one download. $49.</p>
+                                <span class="go ext">See the kit</span>
                             </a>
                             <a class="link-card" href="https://custombiztools.online/" target="_blank" rel="noopener">
                                 <span class="kicker">Tools</span>
